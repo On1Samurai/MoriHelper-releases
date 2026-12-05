@@ -1,27 +1,36 @@
 <!doctype html>
-<html lang="ru">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Mori Helper — политика конфиденциальности</title>
-<style>body{font:16px/1.5 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 16px;color:#222}h2{margin-top:28px}</style></head>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mori Helper — Privacy Policy</title>
+<style>body{font:16px/1.55 system-ui,sans-serif;max-width:760px;margin:40px auto;padding:0 16px;color:#222}h2{margin-top:28px}a{color:#b4501a}hr{margin:40px 0}</style></head>
 <body>
-<h1>Политика конфиденциальности Mori Helper</h1>
-<p>Дата: 5 декабря 2026 г.</p>
+<h1>Mori Helper — Privacy Policy</h1>
+<p>Effective date: December 5, 2026. This policy applies to the Mori Helper desktop application for Windows (“the app”). Home page: <a href="https://on1samurai.github.io/MoriHelper-releases/">on1samurai.github.io/MoriHelper-releases</a>.</p>
 
-<h2>Какие данные использует программа</h2>
-<p>Mori Helper работает на компьютере пользователя. Записи игры, правки и настройки хранятся только на этом компьютере. У разработчика нет сервера, на который программа отправляла бы эти данные.</p>
+<h2>1. Data stored on your computer</h2>
+<p>Game clips, edits, settings and notes are stored only on your computer. The developer does not run any server and does not receive this data.</p>
 
-<h2>Google Диск</h2>
-<p>Если пользователь сам подключает Google Диск, программа запрашивает доступ <code>https://www.googleapis.com/auth/drive.file</code>. Он позволяет только создавать файлы и работать с файлами, которые загрузила сама программа. Остальные файлы на Диске программа не видит.</p>
-<p>Программа загружает на Диск только ролик, который пользователь выбрал кнопкой «На Google Диск». Других данных из аккаунта Google программа не читает, не хранит и никому не передаёт.</p>
-<p>Ключ доступа (токен) хранится только на компьютере пользователя в зашифрованном виде (шифрование Windows). Подключение можно отключить в настройках программы или на странице <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
-<p>Использование и передача информации, полученной из API Google, соответствуют <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, включая требования Limited Use.</p>
+<h2>2. Google user data</h2>
+<p><b>What the app accesses.</b> Only if you connect Google Drive in the app settings, the app requests the OAuth scope <code>https://www.googleapis.com/auth/drive.file</code>. This scope lets the app create files in your Drive and access only the files the app itself created. The app cannot see, read, change or delete any other file in your Drive. The app does not request your name, email address, contacts or any other Google account data.</p>
+<p><b>How the data is used.</b> The app uses this access for a single user-facing feature: when you press “Upload to Google Drive”, the app uploads the MP4 clip you exported to your own Drive. Nothing is uploaded automatically.</p>
+<p><b>Storage and protection.</b> The OAuth refresh token is stored only on your computer, encrypted with Windows data protection (Electron safeStorage). It is never sent to the developer or to anyone other than Google.</p>
+<p><b>Sharing.</b> Google user data is not shared, sold or transferred to anyone. It is not used for advertising, is not used to train AI or machine-learning models, and is never used to create AI-generated non-consensual intimate imagery.</p>
+<p><b>Retention and deletion.</b> The token stays on your computer until you press “Disconnect” in the app settings or uninstall the app; disconnecting deletes the token and revokes it at Google. You can also revoke access at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Files uploaded to your Drive belong to you and can be deleted in Google Drive.</p>
+<p><b>Limited Use.</b> Mori Helper's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
 
-<h2>Яндекс Диск</h2>
-<p>Если пользователь подключает Яндекс Диск, программа получает доступ только к папке приложения на Диске и загружает туда выбранный пользователем ролик. Токен хранится так же — зашифрованным на компьютере пользователя.</p>
+<h2>3. Yandex Disk</h2>
+<p>If you connect Yandex Disk, the app gets access only to its own app folder on your Disk and uploads there the clip you selected. The token is stored encrypted on your computer in the same way.</p>
 
-<h2>Другие сервисы</h2>
-<p>Для обновления законов программа скачивает открытые страницы forum.rmrp.ru. Для проверки обновлений программа обращается к GitHub. Если пользователь пользуется ассистентом, его вопрос и найденные статьи отправляются в сервис нейросети, ключ которого указал пользователь.</p>
+<h2>4. Other network requests</h2>
+<p>The app downloads public pages of forum.rmrp.ru to update the laws, and checks GitHub for app updates. If you use the built-in assistant, your question and the matching law articles are sent to the AI service whose key you entered yourself.</p>
 
-<h2>Контакты</h2>
-<p>Вопросы — через <a href="https://github.com/On1Samurai/MoriHelper-releases/issues">Issues на GitHub</a>.</p>
+<h2>5. Children</h2>
+<p>The app is not directed to children under 13 and does not knowingly collect their data.</p>
+
+<h2>6. Changes and contact</h2>
+<p>Changes to this policy are published on this page. Questions: <a href="https://github.com/On1Samurai/MoriHelper-releases/issues">GitHub Issues</a>.</p>
+<hr>
+<h2 lang="ru">Кратко по-русски</h2>
+<p lang="ru">Программа хранит записи и настройки только на вашем компьютере. При подключении Google Диска она запрашивает лишь доступ drive.file и загружает только ролик, выбранный кнопкой «На Google Диск»; другие файлы Диска ей не видны. Токен хранится зашифрованным на компьютере, никому не передаётся и удаляется кнопкой «Отключить». Данные Google не продаются, не используются для рекламы и обучения ИИ.</p>
 </body>
 </html>
